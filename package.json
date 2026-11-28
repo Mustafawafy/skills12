@@ -1,0 +1,28 @@
+{
+  "name": "edu-modern-learning-skills",
+  "version": "1.0.0",
+  "description": "Educational platform recreating Edu-modern-learning-skills with role-based access control, lectures management, file uploads, and admin/doctor/student dashboards.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "education",
+    "learning",
+    "lectures",
+    "rbac",
+    "admin-dashboard",
+    "doctor-portal",
+    "student-portal"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
